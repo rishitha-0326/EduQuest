@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EduQuest</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #f4f7fc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        .navbar {
+            width: 100%;
+            background: rgba(44, 62, 80, 0.95);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 50px;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            font-size: 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 18px;
+        }
+
+        .user-info span {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+
+        .user-info a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            background: #e74c3c;
+            padding: 10px 15px;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-size: 18px;
+        }
+
+        .user-info a:hover {
+            background: #c0392b;
+        }
+
+        /* Dashboard Container */
+        .dashboard {
+            margin-top: 120px;
+            text-align: center;
+            padding: 30px;
+            font-size: 22px;
+        }
+
+        .dashboard h2 {
+            font-size: 32px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        /* Programming Modules */
+        .modules-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .module-card {
+            background: white;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            font-size: 22px;
+            font-weight: bold;
+            color: #2c3e50;
+            text-decoration: none;
+            width: 180px;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+        }
+
+        .module-card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .module-card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+        }
+
+        /* Back Button */
+        .back-btn {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .back-btn a {
+            text-decoration: none;
+            color: white;
+            background: #3498db;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .back-btn a:hover {
+            background: #217dbb;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            font-size: 18px;
+            margin-top: auto;
+        }
+
+        .footer p {
+            margin: 8px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .modules-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">EduQuest</div>
+        <div class="user-info">
+            <span>👋 Hello, Username!</span>
+            <a href="logout.html">Logout</a>
+        </div>
+    </nav>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <h2>Welcome to Your Dashboard</h2>
+        <p>Select a programming module to get started:</p>
+
+        <!-- Programming Modules -->
+        <div class="modules-container">
+            <a href="c.html" class="module-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/2306/2306114.png" alt="C Logo">
+                C
+            </a>
+            <a href="cpp.html" class="module-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="C++ Logo">
+                C++
+            </a>
+            <a href="python.html" class="module-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/1822/1822899.png" alt="Python Logo">
+                Python
+            </a>
+            <a href="java.html" class="module-card">
+                <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java Logo">
+                Java
+            </a>
+        </div>
+
+        <!-- Back Button -->
+        <div class="back-btn">
+            <a href="index.html">⬅ Back</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 EduQuest | All Rights Reserved</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+    </footer>
+
+</body>
+</html>

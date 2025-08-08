@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - EduQuest</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .signup-container {
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .signup-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            font-size: 26px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            color: #333;
+            background-color: #f9f9f9;
+            transition: border-color 0.3s, background-color 0.3s;
+        }
+
+        .input-field:focus {
+            border-color: #007bff;
+            background-color: #fff;
+            outline: none;
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .form-row .input-field {
+            width: 48%;
+        }
+
+        .signup-button {
+            width: 100%;
+            padding: 14px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .signup-button:hover {
+            background: #0056b3;
+        }
+
+        .footer {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .footer a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            margin-bottom: 15px;
+            width: 80px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .signup-container {
+                padding: 25px;
+            }
+
+            .form-row {
+                flex-direction: column;
+            }
+
+            .form-row .input-field {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="signup-container">
+        <!-- Logo -->
+        <img src="https://th.bing.com/th/id/OIP.kyZDWbBN6DmeX3xyRrSxSAHaH0?w=198&h=209&c=7&r=0&o=5&dpr=1.3&pid=1.7" class="logo">
+
+        <h2>Create Your Account</h2>
+
+        <!-- Change action to your Node.js server's POST route for signup -->
+        <form action="/signup" method="POST">
+            <!-- First Name and Last Name -->
+            <div class="form-row">
+                <input type="text" class="input-field" name="first_name" placeholder="First Name" required>
+                <input type="text" class="input-field" name="last_name" placeholder="Last Name" required>
+            </div>
+
+            <!-- Email and Phone Number -->
+            <input type="email" class="input-field" name="email" placeholder="Email" required>
+            <input type="tel" class="input-field" name="phone_number" placeholder="Phone Number" required>
+
+            <!-- Username and Password -->
+            <input type="text" class="input-field" name="username" placeholder="Username" required>
+            <input type="password" class="input-field" name="password" placeholder="Password" required>
+            <input type="password" class="input-field" name="confirm_password" placeholder="Confirm Password" required>
+
+            <!-- Submit Button -->
+            <button type="submit" class="signup-button">Sign Up</button>
+        </form>
+
+        <div class="footer">
+            <p>Already have an account? <a href="signin.html">Sign In</a></p>
+        </div>
+    </div>
+
+</body>
+</html>
